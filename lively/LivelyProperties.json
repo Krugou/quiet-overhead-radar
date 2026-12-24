@@ -1,0 +1,42 @@
+{
+  "latitude": {
+    "type": "textbox",
+    "text": "Latitude (decimal degrees)",
+    "value": "60.19"
+  },
+  "longitude": {
+    "type": "textbox",
+    "text": "Longitude (decimal degrees)",
+    "value": "24.80"
+  },
+  "searchRadius": {
+    "type": "slider",
+    "text": "Search radius (km)",
+    "help": "Above roughly 190 km around Helsinki, OpenSky charges more per request, so updates come half as often.",
+    "min": 25,
+    "max": 300,
+    "step": 5,
+    "value": 150
+  },
+  "accentColor": {
+    "type": "dropdown",
+    "text": "Accent colour",
+    "value": 0,
+    "items": ["Amber", "Phosphor green", "Monochrome"]
+  },
+  "sweepLine": {
+    "type": "checkbox",
+    "text": "Sweep line",
+    "value": true
+  },
+  "showLabels": {
+    "type": "checkbox",
+    "text": "Aircraft labels",
+    "value": true
+  },
+  "relayUrl": {
+    "type": "textbox",
+    "text": "OpenSky relay URL (needed for live traffic, see README)",
+    "value": ""
+  }
+}
